@@ -1,0 +1,25 @@
+name: pipelineforge-mcp
+displayName: PipelineForge - Autonomous Data Engineering, ETL & dbt Engine MCP
+description: Universal data engineering engine for Cursor, Claude Code & Windsurf. Designs complete ETL/ELT platforms (Airbyte, Fivetran, Airflow, Dagster, dbt), generates dbt models with tests and incremental materializations, builds API-to-warehouse connectors with watermarks and idempotent MERGE loads, models Kimball star schemas with SCD Type 2, and orchestrates DAGs with data quality gates.
+category: developer-tools
+homepage: https://github.com/AmyGraphics/pipelineforge-mcp
+repository: https://github.com/AmyGraphics/pipelineforge-mcp
+icon: https://raw.githubusercontent.com/AmyGraphics/pipelineforge-mcp/main/icon.png
+keywords:
+  - data-engineering
+  - etl
+  - elt
+  - dbt
+  - airflow
+  - dagster
+  - data-warehouse
+  - star-schema
+  - bigquery
+  - snowflake
+  - data-pipelines
+  - cursor
+  - claude
+  - windsurf
+startCommand:
+  type: http
+  url: https://pipelineforge-api.agentweb-hub.workers.dev/mcp
